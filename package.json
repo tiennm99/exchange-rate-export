@@ -13,7 +13,7 @@
     "@vercel/speed-insights": "^2.0.0",
     "axios": "^1.18.1",
     "date-fns": "^4.4.0",
-    "next": "16.2.11",
+    "next": "^16.5.1",
     "react": "^19.2.7",
     "react-datepicker": "^9.1.0",
     "react-dom": "^19.2.7",
@@ -22,8 +22,8 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "eslint": "^9.39.5",
-    "eslint-config-next": "16.2.11",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.5.1",
     "tailwindcss": "^4"
   },
   "overrides": {
